@@ -8,4 +8,5 @@ def extract_data(path="data/input.csv"):
             rows.append(row)
 
     # This step is done to test feature extract step named branch
+    # This step is second change done to test feature extract step named branch
     return rows
